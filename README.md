@@ -50,7 +50,7 @@ Also familiar with Alertmanager, LiteLLM, Express.js, MySQL/MariaDB, Bash, TCP/I
 - **Fitness Tracker** — Java 21 desktop app built with JavaFX, MySQL JDBC, Maven, MVC, and DAO.
 - **Sliding Puzzle Solver** — Python solver exploring BFS, DFS, depth-limited search, and A*.
 - **Web Application** — Full-stack application using PHP, MySQL/MariaDB, HTML, CSS, and JavaScript.
-- [Java project](https://github.com/amine-3bouda/java_project) · [Orange Summer Challenge](https://github.com/amine-3bouda/Orange_Summer_Challenge)
+- [Java project](https://github.com/amine-3bouda/java_project) · [Orange Summer Challenge](https://github.com/amine-3bouda/Orange_Summer_Challenge) · [Web Application](https://github.com/battattta/OTC)
 
 
 <div align="center">
