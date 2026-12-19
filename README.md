@@ -17,7 +17,6 @@ Building reliable systems, automating infrastructure, and learning how to secure
 
 - 🎓 Computer Science student at the Higher Institute of Computer Science (ISI), Tunis
 - ☸️ Interested in Kubernetes, observability, DevOps, DevSecOps, and cybersecurity
-- 🧰 I enjoy turning operational data into useful diagnostics and automation
 - 🏆 CTF player and member of Securinets ISI
 
 ## What I work with
@@ -45,24 +44,6 @@ Building reliable systems, automating infrastructure, and learning how to secure
 
 Also familiar with Alertmanager, LiteLLM, Express.js, MySQL/MariaDB, Bash, TCP/IP, VLANs, Cisco Packet Tracer, and Burp Suite.
 
-## Experience
-
-### DevOps / DevSecOps Intern · TALYS Consulting
-
-- Developed a Kubernetes root cause analysis system to help diagnose incidents across clusters.
-- Built a monitoring and alerting pipeline with Prometheus, Alertmanager, and FastAPI.
-- Integrated LiteLLM to generate incident analysis and potential solutions.
-
-### Network Engineering Intern · BNA
-
-- Designed and simulated a secure network connecting the bank's headquarters to a remote branch.
-- Configured routing, VLANs, and communication between network segments.
-
-### IT / Data Engineering Intern · Tunisair
-
-- Wrote Python scripts to decompress GZIP archives and process airline ticketing and passenger XML data.
-- Designed a conceptual data model to organize the extracted information.
-
 ## Selected projects
 
 - **Kubernetes RCA** — Monitoring-driven incident diagnosis with Prometheus, Alertmanager, FastAPI, and LiteLLM.
@@ -71,25 +52,10 @@ Also familiar with Alertmanager, LiteLLM, Express.js, MySQL/MariaDB, Bash, TCP/I
 - **Web Application** — Full-stack application using PHP, MySQL/MariaDB, HTML, CSS, and JavaScript.
 - [Java project](https://github.com/amine-3bouda/java_project) · [Orange Summer Challenge](https://github.com/amine-3bouda/Orange_Summer_Challenge)
 
-## Highlights
-
-- **Cisco Certified DevNet Associate** — 200-901 DEVASC
-- 🥇 1st place — Securicon ISI Mini CTF 2026
-- 🥉 3rd place — CTRL+CURE CTF and Mini CTF Securinets ISI
-- 4th place — ISETR × ISETZ CTF
-- 6th place — Genesis 2.0 PS Competition
-
-## Community
-
-Member of **Securinets ISI** and **Freeways ISI**; volunteer with the **Tunisian Red Crescent, Ariana Local Committee**.
-
----
 
 <div align="center">
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=amine-3bouda&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amine-3bouda&layout=compact&theme=tokyonight&hide_border=true)
-
-*Always curious, always building.*
 
 </div>
